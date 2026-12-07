@@ -1,0 +1,82 @@
+parameters=127970 train_frames=20719 val_frames=4931 initial_val_rmse_px=19.308
+epoch=001 train_rmse=19.83px val_rmse=18.30px seconds=1.78 best_epoch=1
+epoch=002 train_rmse=18.06px val_rmse=16.84px seconds=1.35 best_epoch=2
+epoch=003 train_rmse=16.35px val_rmse=16.14px seconds=1.36 best_epoch=3
+epoch=004 train_rmse=15.12px val_rmse=15.79px seconds=1.40 best_epoch=4
+epoch=005 train_rmse=14.20px val_rmse=16.03px seconds=1.39 best_epoch=4
+epoch=006 train_rmse=13.46px val_rmse=15.57px seconds=1.43 best_epoch=6
+epoch=007 train_rmse=12.87px val_rmse=16.01px seconds=1.43 best_epoch=6
+epoch=008 train_rmse=12.30px val_rmse=15.87px seconds=1.42 best_epoch=6
+epoch=009 train_rmse=11.77px val_rmse=16.21px seconds=1.36 best_epoch=6
+epoch=010 train_rmse=11.36px val_rmse=16.05px seconds=1.31 best_epoch=6
+epoch=011 train_rmse=10.96px val_rmse=16.10px seconds=1.33 best_epoch=6
+epoch=012 train_rmse=10.64px val_rmse=16.22px seconds=1.36 best_epoch=6
+epoch=013 train_rmse=10.33px val_rmse=16.16px seconds=1.34 best_epoch=6
+epoch=014 train_rmse=10.10px val_rmse=16.30px seconds=1.34 best_epoch=6
+epoch=015 train_rmse=9.80px val_rmse=16.12px seconds=1.38 best_epoch=6
+epoch=016 train_rmse=9.59px val_rmse=16.50px seconds=1.34 best_epoch=6
+epoch=017 train_rmse=9.38px val_rmse=16.59px seconds=1.33 best_epoch=6
+epoch=018 train_rmse=9.15px val_rmse=16.56px seconds=1.30 best_epoch=6
+epoch=019 train_rmse=8.90px val_rmse=16.34px seconds=1.32 best_epoch=6
+epoch=020 train_rmse=8.77px val_rmse=16.46px seconds=1.32 best_epoch=6
+epoch=021 train_rmse=8.60px val_rmse=16.36px seconds=1.34 best_epoch=6
+epoch=022 train_rmse=8.41px val_rmse=16.41px seconds=1.38 best_epoch=6
+epoch=023 train_rmse=8.23px val_rmse=16.77px seconds=1.28 best_epoch=6
+epoch=024 train_rmse=8.05px val_rmse=16.49px seconds=1.32 best_epoch=6
+epoch=025 train_rmse=7.89px val_rmse=16.56px seconds=1.31 best_epoch=6
+epoch=026 train_rmse=7.80px val_rmse=16.71px seconds=1.39 best_epoch=6
+epoch=027 train_rmse=7.67px val_rmse=16.71px seconds=1.43 best_epoch=6
+epoch=028 train_rmse=7.52px val_rmse=16.71px seconds=1.33 best_epoch=6
+epoch=029 train_rmse=7.38px val_rmse=16.81px seconds=1.34 best_epoch=6
+epoch=030 train_rmse=7.26px val_rmse=16.82px seconds=1.34 best_epoch=6
+epoch=031 train_rmse=7.16px val_rmse=16.92px seconds=1.31 best_epoch=6
+epoch=032 train_rmse=7.04px val_rmse=16.72px seconds=1.32 best_epoch=6
+epoch=033 train_rmse=6.92px val_rmse=16.92px seconds=1.34 best_epoch=6
+epoch=034 train_rmse=6.81px val_rmse=16.99px seconds=1.34 best_epoch=6
+epoch=035 train_rmse=6.71px val_rmse=16.95px seconds=1.31 best_epoch=6
+epoch=036 train_rmse=6.61px val_rmse=17.11px seconds=1.36 best_epoch=6
+epoch=037 train_rmse=6.51px val_rmse=17.10px seconds=1.32 best_epoch=6
+epoch=038 train_rmse=6.43px val_rmse=17.16px seconds=1.32 best_epoch=6
+epoch=039 train_rmse=6.34px val_rmse=17.26px seconds=1.36 best_epoch=6
+epoch=040 train_rmse=6.27px val_rmse=17.13px seconds=1.33 best_epoch=6
+epoch=041 train_rmse=6.19px val_rmse=17.05px seconds=1.31 best_epoch=6
+epoch=042 train_rmse=6.12px val_rmse=17.19px seconds=1.34 best_epoch=6
+epoch=043 train_rmse=6.06px val_rmse=17.13px seconds=1.33 best_epoch=6
+epoch=044 train_rmse=5.99px val_rmse=17.10px seconds=1.38 best_epoch=6
+epoch=045 train_rmse=5.92px val_rmse=17.34px seconds=1.32 best_epoch=6
+epoch=046 train_rmse=5.86px val_rmse=17.14px seconds=1.33 best_epoch=6
+epoch=047 train_rmse=5.81px val_rmse=17.26px seconds=1.34 best_epoch=6
+epoch=048 train_rmse=5.75px val_rmse=17.32px seconds=1.33 best_epoch=6
+epoch=049 train_rmse=5.72px val_rmse=17.20px seconds=1.34 best_epoch=6
+epoch=050 train_rmse=5.66px val_rmse=17.34px seconds=1.34 best_epoch=6
+epoch=051 train_rmse=5.61px val_rmse=17.28px seconds=1.38 best_epoch=6
+epoch=052 train_rmse=5.59px val_rmse=17.42px seconds=1.32 best_epoch=6
+epoch=053 train_rmse=5.54px val_rmse=17.32px seconds=1.35 best_epoch=6
+epoch=054 train_rmse=5.51px val_rmse=17.28px seconds=1.34 best_epoch=6
+epoch=055 train_rmse=5.48px val_rmse=17.33px seconds=1.34 best_epoch=6
+epoch=056 train_rmse=5.44px val_rmse=17.36px seconds=1.34 best_epoch=6
+epoch=057 train_rmse=5.43px val_rmse=17.31px seconds=1.33 best_epoch=6
+epoch=058 train_rmse=5.40px val_rmse=17.40px seconds=1.39 best_epoch=6
+epoch=059 train_rmse=5.39px val_rmse=17.39px seconds=1.32 best_epoch=6
+epoch=060 train_rmse=5.37px val_rmse=17.40px seconds=1.33 best_epoch=6
+{
+  "timestamp_utc": "2026-12-05T05:45:02.941377+00:00",
+  "architecture": "single-frame CNN + spatial softmax + state-conditioned MLP; predicts action delta then converts to target xy",
+  "initialization": "random; all network parameters trainable",
+  "parameter_count": 127970,
+  "train_frames": 20719,
+  "validation_frames": 4931,
+  "normalization": "state and action-delta mean/std from training episodes only; image fixed /255, [-1,1]",
+  "selection": "minimum offline validation normalized MSE; no simulation test seeds used",
+  "initial_validation_rmse_px": 19.307575557831306,
+  "best_epoch": 6,
+  "best_validation_loss": 0.5888678489411199,
+  "best_validation_rmse_px": 15.567133359287578,
+  "checkpoint_reload_verified": true,
+  "training_seconds": 81.17317149997689,
+  "peak_allocated_mb": 110.21533203125,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "checkpoint_sha256": "9692289cb58354d0bb3f84cf198a240529b9ea15d5b8c022f3ab08a5fb5e7466",
+  "cache_manifest_sha256": "79440abc65c60bb379460ef07e8c2729a557480c559b343ae5cc5ae4640ef8a1"
+}

@@ -1,0 +1,68 @@
+{
+  "change": "two-frame observations + eight future target positions; execute first two then replan",
+  "training": {
+    "epochs": 60,
+    "seed": 42,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "augmentation": false,
+    "checkpoint_selection": "minimum offline masked normalized sequence MSE"
+  },
+  "development": {
+    "seeds": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009
+    ],
+    "purpose": "diagnosis only; no checkpoint selection or parameter sweep"
+  },
+  "final": {
+    "seeds": [
+      3000,
+      3001,
+      3002,
+      3003,
+      3004,
+      3005,
+      3006,
+      3007,
+      3008,
+      3009,
+      3010,
+      3011,
+      3012,
+      3013,
+      3014,
+      3015,
+      3016,
+      3017,
+      3018,
+      3019,
+      3020,
+      3021,
+      3022,
+      3023,
+      3024,
+      3025,
+      3026,
+      3027,
+      3028,
+      3029
+    ],
+    "max_episode_steps": 300,
+    "success": "coverage > 0.95"
+  },
+  "comparison": "fixed prior single-frame best checkpoint vs newly trained sequence checkpoint",
+  "constraints": [
+    "Do not use old seeds1000-1029 for selection",
+    "Do not tune after final results",
+    "Combined change does not isolate history and chunking effects"
+  ]
+}

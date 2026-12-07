@@ -1,0 +1,26 @@
+[
+  {
+    "run": "random_30",
+    "episodes_verified": 30,
+    "videos_verified": 1,
+    "passed": true
+  },
+  {
+    "run": "ddpm100_30",
+    "episodes_verified": 30,
+    "videos_verified": 2,
+    "passed": true
+  },
+  {
+    "run": "ddpm20_30",
+    "episodes_verified": 30,
+    "videos_verified": 2,
+    "passed": true
+  },
+  {
+    "run": "adapted_head_probe_3",
+    "episodes_verified": 3,
+    "videos_verified": 1,
+    "passed": true
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "timestamp_utc": "2026-12-05T02:16:01.249106+00:00",
+  "python": "3.12.0",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "packages": {
+    "lerobot": "0.7.0",
+    "diffusers": "0.43.0",
+    "gym-pusht": "0.1.8",
+    "gymnasium": "1.4.0",
+    "numpy": "2.2.6"
+  },
+  "settings": {
+    "model": "models\\diffusion_pusht",
+    "output": "outputs\\random_30",
+    "policy": "random",
+    "device": "cuda",
+    "denoise_steps": 100,
+    "episodes": 30,
+    "start_seed": 1000,
+    "max_steps": 300,
+    "videos": 1
+  },
+  "model_source": null,
+  "success_definition": "gym-pusht info.is_success; coverage > 0.95",
+  "timing_definition": "synchronized GPU action selection, excluding env.step/render/video; chunk time only when new actions predicted",
+  "parameter_count": 0
+}

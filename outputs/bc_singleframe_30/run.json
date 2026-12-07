@@ -1,0 +1,33 @@
+{
+  "timestamp_utc": "2026-12-05T05:45:52.117490+00:00",
+  "python": "3.12.0",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "packages": {
+    "lerobot": "0.7.0",
+    "diffusers": "0.43.0",
+    "gym-pusht": "0.1.8",
+    "gymnasium": "1.4.0",
+    "numpy": "2.2.6"
+  },
+  "settings": {
+    "model": "models\\diffusion_pusht",
+    "output": "outputs\\bc_singleframe_30",
+    "policy": "bc",
+    "checkpoint": "outputs\\bc_from_scratch_60epochs\\best.pt",
+    "device": "cuda",
+    "denoise_steps": 100,
+    "episodes": 30,
+    "start_seed": 1000,
+    "max_steps": 300,
+    "videos": 2,
+    "head": null
+  },
+  "model_source": null,
+  "success_definition": "gym-pusht info.is_success; coverage > 0.95",
+  "timing_definition": "synchronized GPU action selection, excluding env.step/render/video; chunk time only when new actions predicted",
+  "checkpoint_sha256": "9692289cb58354d0bb3f84cf198a240529b9ea15d5b8c022f3ab08a5fb5e7466",
+  "policy_source": "locally trained single-frame visual BC, random initialization",
+  "parameter_count": 127970
+}

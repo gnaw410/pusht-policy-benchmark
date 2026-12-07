@@ -1,0 +1,26 @@
+[
+  {
+    "run": "bc_dev_10",
+    "episodes_verified": 10,
+    "videos_verified": 1,
+    "passed": true
+  },
+  {
+    "run": "chunk_bc_dev_10",
+    "episodes_verified": 10,
+    "videos_verified": 1,
+    "passed": true
+  },
+  {
+    "run": "bc_final_30",
+    "episodes_verified": 30,
+    "videos_verified": 2,
+    "passed": true
+  },
+  {
+    "run": "chunk_bc_final_30",
+    "episodes_verified": 30,
+    "videos_verified": 2,
+    "passed": true
+  }
+]

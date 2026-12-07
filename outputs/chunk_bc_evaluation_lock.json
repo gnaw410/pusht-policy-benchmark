@@ -1,0 +1,9 @@
+{
+  "timestamp_utc": "2026-12-05T06:17:39.916856+00:00",
+  "checkpoint_sha256": {
+    "single": "9692289cb58354d0bb3f84cf198a240529b9ea15d5b8c022f3ab08a5fb5e7466",
+    "chunk": "86685e040c988586163ba2500db9e9c6f8fdffc330471332e0ced78c4dc34a42"
+  },
+  "protocol_sha256": "659c66fce3aac2de285c96e1cd6ef3e8f6376820435b0dc7e8fb5324e948a06a",
+  "note": "Locked before any development/final rollouts; no search or model changes permitted in this experiment"
+}

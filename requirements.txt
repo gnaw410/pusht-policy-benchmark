@@ -1,0 +1,9 @@
+lerobot==0.7.0
+diffusers==0.43.0
+gym-pusht==0.1.8
+numpy==2.2.6
+pyarrow==26.0.1
+imageio==2.38.2
+imageio-ffmpeg==0.8.2
+matplotlib==3.11.2
+pytest==9.2.0

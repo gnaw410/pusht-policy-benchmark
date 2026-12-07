@@ -1,0 +1,42 @@
+{
+  "completed": true,
+  "stages": [
+    [
+      "benchmark.py",
+      "--episodes",
+      "30",
+      "--denoise-steps",
+      "20",
+      "--videos",
+      "2",
+      "--output",
+      "outputs/ddpm20_30"
+    ],
+    [
+      "summarize.py",
+      "outputs/random_30",
+      "outputs/ddpm100_30",
+      "outputs/ddpm20_30"
+    ],
+    [
+      "train_probe.py",
+      "--data",
+      "D:/llm/datasets/lerobot/pusht",
+      "--steps",
+      "50"
+    ],
+    [
+      "benchmark.py",
+      "--episodes",
+      "3",
+      "--denoise-steps",
+      "20",
+      "--videos",
+      "1",
+      "--head",
+      "outputs/training_probe/action_head.pt",
+      "--output",
+      "outputs/adapted_head_probe_3"
+    ]
+  ]
+}

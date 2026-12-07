@@ -1,0 +1,2 @@
+{"epoch": 1, "train_loss": 0.9408029541355273, "train_rmse_px": 19.680126475162556, "validation_loss": 0.7829617856361638, "validation_rmse_px": 17.949590442912406, "seconds": 1.7570796000072733}
+{"epoch": 2, "train_loss": 0.784311507937358, "train_rmse_px": 17.971186053096627, "validation_loss": 0.6981914986753724, "validation_rmse_px": 16.95135059005512, "seconds": 1.3388359000673518}

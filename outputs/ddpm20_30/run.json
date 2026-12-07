@@ -1,0 +1,47 @@
+{
+  "timestamp_utc": "2026-12-05T02:48:43.382262+00:00",
+  "python": "3.12.0",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "packages": {
+    "lerobot": "0.7.0",
+    "diffusers": "0.43.0",
+    "gym-pusht": "0.1.8",
+    "gymnasium": "1.4.0",
+    "numpy": "2.2.6"
+  },
+  "settings": {
+    "model": "models\\diffusion_pusht",
+    "output": "outputs\\ddpm20_30",
+    "policy": "diffusion",
+    "device": "cuda",
+    "denoise_steps": 20,
+    "episodes": 30,
+    "start_seed": 1000,
+    "max_steps": 300,
+    "videos": 2,
+    "head": null
+  },
+  "model_source": {
+    "repo_id": "lerobot/diffusion_pusht",
+    "revision": "84a7c23178445c6bbf7e1a884ff497017910f653",
+    "files": {
+      "config.json": {
+        "bytes": 1509,
+        "sha256": "d391a7bf488accd1c26b2043482f0060b0855b1ec236f3d7358486918472c0a5"
+      },
+      "model.safetensors": {
+        "bytes": 1050862408,
+        "sha256": "995d14d35db57d95c35ad9704c3d79c8612b7bc45f3877e5c46c2cdc516856a8"
+      },
+      "README.md": {
+        "bytes": 2939,
+        "sha256": "122b7d5067abfaf7e2ac44e6ab184bee8fb5c58d777e82d5c92bd3849dd308c3"
+      }
+    }
+  },
+  "success_definition": "gym-pusht info.is_success; coverage > 0.95",
+  "timing_definition": "synchronized GPU action selection, excluding env.step/render/video; chunk time only when new actions predicted",
+  "parameter_count": 262709026
+}
