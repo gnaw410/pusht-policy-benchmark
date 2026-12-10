@@ -59,6 +59,10 @@ python -m venv .venv
 - `outputs/report/`：汇总报告、JSON、CSV 与对照图，只有实验全部完成后生成。
 - `outputs/training_probe/`：有限训练更新与 checkpoint 恢复验证。
 
+## SmolVLA SO100 简化任务闭环
+
+新增 [SmolVLA Task v2](smolvla_task_v2/README.md)：基于 LeRobot SmolVLA 和 MuJoCo SO100 仿真，移除最终释放要求后，Adapted v2 在20个新初始条件上取得11/20（55%）成功率，官方基座为0/20。该协议是独立简化任务，不能与原完整释放任务的结果混报，也不代表真机成功率。
+
 ## 已完成的本机实验
 
 正式实验使用同样的 30 个初始种子，各组最多 300 步：随机基线 0/30 成功；DDPM100 为 20/30（66.7%）；DDPM20 为 22/30（73.3%）。动作块生成均值从 1450.9ms 降至 297.5ms，约 4.88 倍加速。两组峰值模型分配显存约 1101MiB。

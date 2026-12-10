@@ -1,0 +1,138 @@
+{
+  "summary": {
+    "expert": {
+      "successes": 20,
+      "episodes": 20,
+      "success_rate": 1.0,
+      "wilson_95ci": [
+        0.8388748419471806,
+        1.0
+      ],
+      "lifted_episodes": 20,
+      "inside_at_end": 20,
+      "mean_final_distance_xy": 0.002572327863871176,
+      "arm_table_contact_episodes": 0,
+      "clipped_executed_targets_per_joint": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "hold": {
+      "successes": 0,
+      "episodes": 20,
+      "success_rate": 0.0,
+      "wilson_95ci": [
+        0.0,
+        0.16112515805281938
+      ],
+      "lifted_episodes": 0,
+      "inside_at_end": 0,
+      "mean_final_distance_xy": 0.10419112234593826,
+      "arm_table_contact_episodes": 0,
+      "clipped_executed_targets_per_joint": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "base": {
+      "successes": 0,
+      "episodes": 20,
+      "success_rate": 0.0,
+      "wilson_95ci": [
+        0.0,
+        0.16112515805281938
+      ],
+      "lifted_episodes": 0,
+      "inside_at_end": 0,
+      "mean_final_distance_xy": 0.12831697514992696,
+      "arm_table_contact_episodes": 20,
+      "clipped_executed_targets_per_joint": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6209
+      ]
+    },
+    "adapted_v2": {
+      "successes": 11,
+      "episodes": 20,
+      "success_rate": 0.55,
+      "wilson_95ci": [
+        0.34208534245034233,
+        0.7418021417443759
+      ],
+      "lifted_episodes": 12,
+      "inside_at_end": 12,
+      "mean_final_distance_xy": 0.04140782442075473,
+      "arm_table_contact_episodes": 0,
+      "clipped_executed_targets_per_joint": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1596
+      ]
+    },
+    "adapted_v3": {
+      "successes": 6,
+      "episodes": 20,
+      "success_rate": 0.3,
+      "wilson_95ci": [
+        0.1454772448676043,
+        0.5189728183535235
+      ],
+      "lifted_episodes": 6,
+      "inside_at_end": 8,
+      "mean_final_distance_xy": 0.06449145926628277,
+      "arm_table_contact_episodes": 0,
+      "clipped_executed_targets_per_joint": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3475
+      ]
+    }
+  },
+  "paired_comparisons": {
+    "base_to_adapted_v2": {
+      "failure_to_success": 11,
+      "success_to_failure": 0,
+      "success_rate_difference": 0.55,
+      "episode_bootstrap_95ci": [
+        0.35,
+        0.75
+      ],
+      "mcnemar_exact_two_sided_p": 0.0009765625
+    },
+    "base_to_adapted_v3": {
+      "failure_to_success": 6,
+      "success_to_failure": 0,
+      "success_rate_difference": 0.3,
+      "episode_bootstrap_95ci": [
+        0.1,
+        0.5
+      ],
+      "mcnemar_exact_two_sided_p": 0.03125
+    }
+  },
+  "limitations": [
+    "20 initial seeds, one policy sampling seed per initial condition",
+    "one task and narrow initial-position distribution",
+    "simulation only; no real-world transfer or language disambiguation evidence",
+    "oracle expert observes privileged state; learned policies see images and arm state only"
+  ],
+  "all_initial_conditions_matched": true
+}

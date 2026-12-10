@@ -1,0 +1,1483 @@
+{
+  "name": "SO100 cube-to-tray physical simulation v2 (release not required)",
+  "joint_order": [
+    "Rotation",
+    "Pitch",
+    "Elbow",
+    "Wrist_Pitch",
+    "Wrist_Roll",
+    "Jaw"
+  ],
+  "action_units": "absolute joint target radians",
+  "model_source": {
+    "repo": "google-deepmind/mujoco_menagerie",
+    "revision": "526cc497b73413ecd990200b926be9357c6e6b26",
+    "license": "Apache-2.0",
+    "files": {
+      "assets/Base.stl": {
+        "bytes": 443484,
+        "sha256": "bb8afb0303c0125f265a797625cfaf646ac214d5d2dc9c986348c415755e2a74",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Base.stl"
+      },
+      "assets/Base_Motor.stl": {
+        "bytes": 154284,
+        "sha256": "aac4485d448eca418d2a93df3f78f449bd59b21ec1af2a579171819fd44ea576",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Base_Motor.stl"
+      },
+      "assets/Fixed_Jaw.stl": {
+        "bytes": 264584,
+        "sha256": "5528867073033eaa4c27a8087180954f3f0635bd69d517d5cace92f01dd266b2",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Fixed_Jaw.stl"
+      },
+      "assets/Fixed_Jaw_Collision_1.stl": {
+        "bytes": 1484,
+        "sha256": "c6f83e6b45d9bd3e3af5f624bd514604230609ff9a941702ab890cf366c684dd",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Fixed_Jaw_Collision_1.stl"
+      },
+      "assets/Fixed_Jaw_Collision_2.stl": {
+        "bytes": 22284,
+        "sha256": "4b142e4390f13b15982612e705fa8e593a84c735ed4744aa72e555c06144a740",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Fixed_Jaw_Collision_2.stl"
+      },
+      "assets/Fixed_Jaw_Motor.stl": {
+        "bytes": 151884,
+        "sha256": "0321bfb902d5a119c4f2a934ab4be7e9ea8c93a02e1685f066f99c24a5ca3ecf",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Fixed_Jaw_Motor.stl"
+      },
+      "assets/Lower_Arm.stl": {
+        "bytes": 347184,
+        "sha256": "a04511bc65cbb702b2d6023764de947888b06a09fbf272803f39c22724329a3e",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Lower_Arm.stl"
+      },
+      "assets/Lower_Arm_Motor.stl": {
+        "bytes": 151884,
+        "sha256": "07368fa4c50dea70e8157accee71072120c0cb374f672c85aba1d081702bc476",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Lower_Arm_Motor.stl"
+      },
+      "assets/Moving_Jaw.stl": {
+        "bytes": 177184,
+        "sha256": "6d9c923024c75e6f0a8d8300317c4d8a17dd49880260cbc60b7fe5e0c6dadfa8",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Moving_Jaw.stl"
+      },
+      "assets/Moving_Jaw_Collision_1.stl": {
+        "bytes": 1084,
+        "sha256": "2221d6aab391dda19dd6a65e20d6a6fab3614e375e4b663ec48bc6e71f5bd258",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Moving_Jaw_Collision_1.stl"
+      },
+      "assets/Moving_Jaw_Collision_2.stl": {
+        "bytes": 684,
+        "sha256": "090684040392589bdb07436debf17da0af8998c7b954c252fecf7a59515da020",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Moving_Jaw_Collision_2.stl"
+      },
+      "assets/Moving_Jaw_Collision_3.stl": {
+        "bytes": 18884,
+        "sha256": "f7fd477de449365ba659425a01ac8c3c0f299b8609a6b832968b7fdb616d3746",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Moving_Jaw_Collision_3.stl"
+      },
+      "assets/Rotation_Pitch.stl": {
+        "bytes": 347584,
+        "sha256": "4a1476f57d28d2c065bc0ede6a674cb3ebacf1193372916ef1e0ff32eeb92cf0",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Rotation_Pitch.stl"
+      },
+      "assets/Rotation_Pitch_Motor.stl": {
+        "bytes": 154284,
+        "sha256": "f4fbcf18d8f2e91d12a767c1679430140dce0c81ea1478cc153bfce3a162db61",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Rotation_Pitch_Motor.stl"
+      },
+      "assets/Upper_Arm.stl": {
+        "bytes": 215184,
+        "sha256": "d97ad37c90400fe39bb2d5ace8b4290f3d1262e13f1d4f166494421752d5f3b7",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Upper_Arm.stl"
+      },
+      "assets/Upper_Arm_Motor.stl": {
+        "bytes": 152284,
+        "sha256": "bafdb2cb9e9a884e62b5fbf15b1f706a65771da82764dbe703df128d9f34d723",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Upper_Arm_Motor.stl"
+      },
+      "assets/Wrist_Pitch_Roll.stl": {
+        "bytes": 341684,
+        "sha256": "58e83ce1c8b24e1fa3a79672ea965ea4143986c81a21386dcd6da1cbcfdc94bb",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Wrist_Pitch_Roll.stl"
+      },
+      "assets/Wrist_Pitch_Roll_Motor.stl": {
+        "bytes": 133684,
+        "sha256": "89ac3fb1d2536fa4f7c40e7449be4b934d7d776f9cd0453c842767f980ff6c18",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/assets/Wrist_Pitch_Roll_Motor.stl"
+      },
+      "so_arm100.xml": {
+        "bytes": 8328,
+        "sha256": "1901fe7e86d2458e2011390bf52014c1f6f4fcea79abef1788b3108ea9781955",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/so_arm100.xml"
+      },
+      "LICENSE": {
+        "bytes": 11357,
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/LICENSE"
+      },
+      "README.md": {
+        "bytes": 1691,
+        "sha256": "f1b528b98d3727b0f7533ff3d1d5508dbdfa94b6137299a598a0561fcb80c3cf",
+        "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/526cc497b73413ecd990200b926be9357c6e6b26/trs_so_arm100/README.md"
+      }
+    }
+  },
+  "scene_xml_sha256": "3e893d8717cd61d914562a47b741831a9963967150eac74528b91381e257d395",
+  "fps": 30,
+  "physics_timestep": 0.002,
+  "camera_resolution": [
+    256,
+    256
+  ],
+  "cameras": [
+    "top",
+    "wrist"
+  ],
+  "policy_keys": [
+    "camera1",
+    "camera2"
+  ],
+  "policy_resize": [
+    256,
+    256
+  ],
+  "horizon": 20,
+  "execute_steps": 5,
+  "max_episode_steps": 400,
+  "task": "Pick up the red cube and place it in the blue tray.",
+  "initial_distribution": {
+    "cube_x": [
+      -0.025,
+      0.025
+    ],
+    "cube_y": [
+      -0.245,
+      -0.215
+    ],
+    "cube_z": 0.02,
+    "tray": [
+      0.1,
+      -0.22,
+      0
+    ]
+  },
+  "demonstrations": [
+    {
+      "seed": 100,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 101,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 102,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 103,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 104,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 105,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 106,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 107,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 108,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 109,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 111,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 112,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 113,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 114,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 115,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 116,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 117,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 118,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 119,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 120,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 121,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 122,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 123,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 124,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 125,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 126,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 127,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 128,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 129,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 130,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 131,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 132,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 135,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 136,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 137,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 138,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 139,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 140,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 141,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 142,
+      "split": "train",
+      "frames": 335
+    },
+    {
+      "seed": 143,
+      "split": "validation",
+      "frames": 335
+    },
+    {
+      "seed": 144,
+      "split": "validation",
+      "frames": 335
+    },
+    {
+      "seed": 145,
+      "split": "validation",
+      "frames": 335
+    },
+    {
+      "seed": 146,
+      "split": "validation",
+      "frames": 335
+    },
+    {
+      "seed": 147,
+      "split": "validation",
+      "frames": 335
+    },
+    {
+      "seed": 148,
+      "split": "validation",
+      "frames": 335
+    },
+    {
+      "seed": 149,
+      "split": "validation",
+      "frames": 335
+    },
+    {
+      "seed": 150,
+      "split": "validation",
+      "frames": 335
+    },
+    {
+      "seed": 151,
+      "split": "validation",
+      "frames": 335
+    },
+    {
+      "seed": 152,
+      "split": "validation",
+      "frames": 335
+    }
+  ],
+  "attempts": [
+    {
+      "seed": 100,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09881473345647593,
+          -0.2185769119746777,
+          0.025946627994350623
+        ],
+        "speed": 2.795011914366663e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 101,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09879750777379497,
+          -0.21859351267431817,
+          0.02594662799435064
+        ],
+        "speed": 2.086963812430854e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 102,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09888425988312897,
+          -0.21853477554838616,
+          0.02594662799435066
+        ],
+        "speed": 1.6524590853630684e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 103,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09878090694875148,
+          -0.21848155130016558,
+          0.025946627994350647
+        ],
+        "speed": 2.4361337917277177e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 104,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.0989198413848271,
+          -0.2187621417216355,
+          0.025946627994350668
+        ],
+        "speed": 2.2800499222334373e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 105,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09878557313471467,
+          -0.2183421503624787,
+          0.02594662799435066
+        ],
+        "speed": 4.552526218218941e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 106,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09900465428602749,
+          -0.21880238611671352,
+          0.02594662799435065
+        ],
+        "speed": 2.3343254507597048e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 107,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.0988640720392307,
+          -0.21838011404623137,
+          0.025946627994350626
+        ],
+        "speed": 3.229343485597037e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 108,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.0988304591798088,
+          -0.21853015590363048,
+          0.025946627994350647
+        ],
+        "speed": 5.285753163206465e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 109,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09875190425979832,
+          -0.21821004663299326,
+          0.02594662799435066
+        ],
+        "speed": 5.857132752575095e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 110,
+      "success": false,
+      "final_info": {
+        "success": false,
+        "lifted": false,
+        "inside_tray": false,
+        "cube_pos": [
+          0.022704781790190857,
+          -0.20688943350917283,
+          0.019946627994350645
+        ],
+        "speed": 3.602265390195867e-12,
+        "stable_frames": 0,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 111,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09904983581816998,
+          -0.21868411603661114,
+          0.02594662799435064
+        ],
+        "speed": 2.7852886458519094e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 112,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.0975448723753569,
+          -0.2193824114182496,
+          0.02594662799435066
+        ],
+        "speed": 2.869671772468435e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 113,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09912277142044537,
+          -0.21879301165475643,
+          0.02594662799435065
+        ],
+        "speed": 1.619587677529429e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 114,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09898357027918116,
+          -0.2185673085666677,
+          0.025946627994350678
+        ],
+        "speed": 2.6356074259935283e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 115,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09889875097625622,
+          -0.21847176154967668,
+          0.02594662799435066
+        ],
+        "speed": 2.930604137885767e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 116,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09899174365140788,
+          -0.21869597172128363,
+          0.02594662799435065
+        ],
+        "speed": 2.2495161960347264e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 117,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09887858961373176,
+          -0.21855788667281695,
+          0.025946627994350668
+        ],
+        "speed": 6.13817241277686e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 118,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09983586920441068,
+          -0.21824704607334375,
+          0.025946627994350636
+        ],
+        "speed": 2.956931568369378e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 119,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.10069334407633855,
+          -0.21732999812383128,
+          0.025946627994350654
+        ],
+        "speed": 2.4252570880504685e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 120,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09885014418278179,
+          -0.21856829407201223,
+          0.02594662799435066
+        ],
+        "speed": 5.859600845390255e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 121,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.0988810212803172,
+          -0.218367840081473,
+          0.02594662799435065
+        ],
+        "speed": 3.325868276277991e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 122,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.0989237538471571,
+          -0.2186567123810704,
+          0.02594662799435064
+        ],
+        "speed": 2.60175805043935e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 123,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09892319567146775,
+          -0.21843668276129918,
+          0.02594662799435063
+        ],
+        "speed": 2.6716695981399576e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 124,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.0988782301927885,
+          -0.21862093851654105,
+          0.02594662799435062
+        ],
+        "speed": 2.8633381605264174e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 125,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09885996398748809,
+          -0.21857423630533127,
+          0.025946627994350678
+        ],
+        "speed": 1.7190304255340915e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 126,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09835725181368801,
+          -0.21941007732605652,
+          0.025946627994350654
+        ],
+        "speed": 3.171880892981951e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 127,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09897997365010187,
+          -0.21852614571179851,
+          0.025946627994350647
+        ],
+        "speed": 2.39251585949707e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 128,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.0988595452129909,
+          -0.21837303359229907,
+          0.025946627994350636
+        ],
+        "speed": 3.167889481795364e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 129,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.0987298173263782,
+          -0.2184419093369716,
+          0.02594662799435064
+        ],
+        "speed": 2.773325867665613e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 130,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09865845725999155,
+          -0.21831421545910903,
+          0.02594662799435064
+        ],
+        "speed": 5.101541613850986e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 131,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.0988457586419862,
+          -0.21837173571285093,
+          0.025946627994350647
+        ],
+        "speed": 3.299372385287485e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 132,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09732493157578455,
+          -0.21971750257863865,
+          0.025946627994350623
+        ],
+        "speed": 2.1716413393173005e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 133,
+      "success": false,
+      "final_info": {
+        "success": false,
+        "lifted": false,
+        "inside_tray": false,
+        "cube_pos": [
+          0.023065456518408828,
+          -0.20024142906858547,
+          0.019946627994350614
+        ],
+        "speed": 3.188183830145048e-12,
+        "stable_frames": 0,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 134,
+      "success": false,
+      "final_info": {
+        "success": false,
+        "lifted": false,
+        "inside_tray": false,
+        "cube_pos": [
+          0.02272350160371123,
+          -0.20035657775601584,
+          0.019946627994350662
+        ],
+        "speed": 7.460615939898719e-12,
+        "stable_frames": 0,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 135,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09883354166769122,
+          -0.21832204840362546,
+          0.025946627994350623
+        ],
+        "speed": 5.869126239227968e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 136,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09891812038838434,
+          -0.21853099120331854,
+          0.025946627994350636
+        ],
+        "speed": 1.682641512436492e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 137,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.0989613795963723,
+          -0.2187917071373536,
+          0.02594662799435064
+        ],
+        "speed": 7.084029131261692e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 138,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09870180819206967,
+          -0.21818562610528755,
+          0.02594662799435063
+        ],
+        "speed": 1.726383433082999e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 139,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09864802199221212,
+          -0.21827485192015064,
+          0.02594662799435066
+        ],
+        "speed": 2.0966414199176468e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 140,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09884334312504915,
+          -0.21838113172793747,
+          0.025946627994350668
+        ],
+        "speed": 3.9022893890289945e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 141,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09885302932049596,
+          -0.21852821966873665,
+          0.025946627994350654
+        ],
+        "speed": 3.662685383806724e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 142,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.0990091163907048,
+          -0.21852980181880033,
+          0.025946627994350636
+        ],
+        "speed": 6.074729104948104e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 143,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.0986494078215869,
+          -0.21837586695325284,
+          0.025946627994350636
+        ],
+        "speed": 1.8100067024747668e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 144,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09897456751330098,
+          -0.21866049121256395,
+          0.025946627994350633
+        ],
+        "speed": 2.6054247614567435e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 145,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09887198369645817,
+          -0.21833632619429258,
+          0.025946627994350623
+        ],
+        "speed": 1.6051989251853888e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 146,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09892843402361053,
+          -0.21865613652953514,
+          0.025946627994350657
+        ],
+        "speed": 2.529716510049938e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 147,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.10027576931431975,
+          -0.2174975574088065,
+          0.025946627994350654
+        ],
+        "speed": 3.057144423704795e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 148,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09884550376680282,
+          -0.21835589517466775,
+          0.02594662799435065
+        ],
+        "speed": 3.176496279818739e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 149,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09910577887015509,
+          -0.21879558317977554,
+          0.025946627994350654
+        ],
+        "speed": 1.6235936279061933e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 150,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09831285124313106,
+          -0.21935662683545307,
+          0.02594662799435062
+        ],
+        "speed": 2.94735619186559e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 151,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.0985534530681943,
+          -0.21832324034683817,
+          0.02594662799435063
+        ],
+        "speed": 5.324732487357411e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    },
+    {
+      "seed": 152,
+      "success": true,
+      "final_info": {
+        "success": true,
+        "lifted": true,
+        "inside_tray": true,
+        "cube_pos": [
+          0.09893480638301225,
+          -0.21864358026094174,
+          0.025946627994350668
+        ],
+        "speed": 2.2076003652397953e-11,
+        "stable_frames": 43,
+        "frame": 335
+      },
+      "steps": 335
+    }
+  ],
+  "stats": {
+    "observation.state": {
+      "mean": [
+        0.2539680501712422,
+        -1.6353466364252034,
+        1.8430768150358057,
+        1.3777424255146908,
+        -0.09506798608198877,
+        0.5924602105768759
+      ],
+      "std": [
+        0.2467638306830532,
+        0.07776097482760937,
+        0.1630277585266387,
+        0.15371501906817292,
+        0.3249767409500444,
+        0.23101726283208
+      ],
+      "min": [
+        -0.14227885007858276,
+        -1.877220630645752,
+        1.5749226808547974,
+        1.089065670967102,
+        -1.5699999332427979,
+        0.35304293036460876
+      ],
+      "max": [
+        0.5192294716835022,
+        -1.5278230905532837,
+        2.2566027641296387,
+        1.5699983835220337,
+        -5.715949555451516e-06,
+        0.8991039395332336
+      ],
+      "count": [
+        13400
+      ]
+    },
+    "action": {
+      "mean": [
+        0.26037538511211067,
+        -1.643119885619007,
+        1.8373489448561597,
+        1.3771118613677238,
+        -0.07967163837984417,
+        0.3597755478743686
+      ],
+      "std": [
+        0.24746860123572678,
+        0.07629707553459183,
+        0.16439605202166344,
+        0.15516244199551354,
+        0.2926197321477314,
+        0.4657475843665513
+      ],
+      "min": [
+        -0.14295031130313873,
+        -1.8864001035690308,
+        1.5752801895141602,
+        1.097359538078308,
+        -1.5662282705307007,
+        -0.12999999523162842
+      ],
+      "max": [
+        0.5196399092674255,
+        -1.534669041633606,
+        2.25211238861084,
+        1.5697669982910156,
+        2.804723564509004e-08,
+        0.8999999761581421
+      ],
+      "count": [
+        13400
+      ]
+    }
+  },
+  "evaluation_seeds": [
+    3000,
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010,
+    3011,
+    3012,
+    3013,
+    3014,
+    3015,
+    3016,
+    3017,
+    3018,
+    3019
+  ],
+  "policy_noise_seed_offset": 90000,
+  "success": "cube lifted above .065m at any point; center within .025m of tray xy and z in (.018,.045); speed<.035m/s for 15 consecutive frames; release NOT required (user-approved 2026-12-10)",
+  "training_steps": 1000,
+  "batch_size": 4,
+  "lr": 5e-05,
+  "warmup_steps": 50,
+  "validation_every": 200,
+  "scope": "simulated task v2; no real-robot transfer claim; one language instruction; privileged expert only in demos/reference; success definition changed vs v1 protocol, numbers not comparable across protocols",
+  "selection": "pre-committed: filter checkpoints by clean label provenance (exclude runs trained with d2/d3/d4), then max dev-seed(1500-1509) success_v2 rescore of saved trajectories (results/rescore_task_v2.json); chosen=adaptation_v7/snapshot_010000 (8/10); v3 has no dev trajectories and does not participate; adapted_v3 slot holds adaptation_v3/best as clean-provenance reference only",
+  "success_key": "success_v2",
+  "method_mapping": {
+    "adapted_v2": "runs/adaptation_v7/snapshot_010000.safetensors (chosen)",
+    "adapted_v3": "runs/adaptation_v3/best_trainable.safetensors (reference)"
+  }
+}
