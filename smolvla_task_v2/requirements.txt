@@ -1,0 +1,15 @@
+# GPU PyTorch/torchvision must be installed first from the matching official CUDA index.
+# Exact locally verified CUDA wheel versions are recorded in results/*/metrics.json.
+lerobot==0.7.0
+transformers==5.22.2
+accelerate==1.16.0
+num2words==0.5.14
+safetensors==0.8.0
+numpy==2.2.6
+opencv-python-headless>=4.10
+pyarrow>=21
+Pillow>=11
+mujoco==4.1.0
+scipy==1.18.1
+imageio==2.38.2
+imageio-ffmpeg==0.8.2

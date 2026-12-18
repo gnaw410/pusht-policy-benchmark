@@ -1,0 +1,7 @@
+data/
+cache/
+models/
+simulation/data/
+simulation/cache/
+simulation/runs/
+*.parts/

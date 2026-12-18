@@ -1,5 +1,7 @@
 # PushT 视觉动作策略复现与评估
 
+本仓库包含两个项目：[PushT 策略评估](#pusht-视觉动作策略复现与评估)和 [SmolVLA SO100 仿真任务](smolvla_task_v2/README.md)。本项目新增代码采用 [MIT 许可证](LICENSE)；第三方代码、模型、数据及机器人资产保留各自许可，详见 [上游来源](THIRD_PARTY.md)。
+
 使用官方 LeRobot Diffusion Policy 预训练权重，构建 PushT 数据检查、闭环仿真、种子固定的对照实验与结果汇总工具。项目由 AI 辅助实现，学习者需要逐项复核代码与实验后再将实际承担的工作写入简历。
 
 ## 功能

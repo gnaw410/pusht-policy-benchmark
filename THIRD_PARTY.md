@@ -1,5 +1,14 @@
 # 上游来源与贡献边界
 
+本仓库新增代码按根目录 `LICENSE` 中的 MIT 许可证提供。该许可不替代第三方资产自身许可，也不授予上游商标权。公开预训练模型和数据集需要单独下载并遵守各自许可。
+
+## SmolVLA 子项目
+
+- `smolvla_task_v2/` 的仿真、训练、评估与辅助脚本为本项目新增内容，使用 LeRobot SmolVLA 实现及公开模型；没有把预训练基础模型归为本项目独立训练的成果。
+- SmolVLA 基础模型：`lerobot/smolvla_base`，revision `5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6`；骨干配置：`HuggingFaceTB/SmolVLM2-500M-Video-Instruct`，revision `4cde9d208e19519c36917aa170fffc7e381aa0ad`。权重未包含在仓库内，下载时以各自模型卡许可为准。
+- 下载脚本还支持公开的 `lerobot/svla_so100_pickplace` 数据集；它与本项目匹配仿真任务的自行采集演示数据不同，不能替代后者复现实验。
+- `smolvla_task_v2/simulation/vendor/so100/` 来自 Google DeepMind MuJoCo Menagerie，保留目录内的 Apache-2.0 `LICENSE`、上游说明与 `source.json` 文件哈希及来源；根目录 MIT 许可证不覆盖这些文件。
+
 ## 使用的上游资产
 
 | 资产 | 来源 | 用途 |
